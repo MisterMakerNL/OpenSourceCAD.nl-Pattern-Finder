@@ -22,6 +22,7 @@
     "commands:timeline"
   ],
   "files": [
-    { "asset": "oprp.zip", "role": "package" }
+    { "asset": "oprp.zip", "role": "package" },
+    { "path": "docs/cover.png", "role": "image" }
   ]
 }

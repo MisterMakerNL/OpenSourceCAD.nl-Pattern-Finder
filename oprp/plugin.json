@@ -1,7 +1,7 @@
 {
   "id": "oprp",
   "name": "OpensourceCad.nl Pattern recognition Plugin (OPRP)",
-  "version": "0.6.6",
+  "version": "0.6.7",
   "updates": {"github": "MisterMakerNL/OpenSourceCAD.nl-Pattern-Finder"},
   "description": "Beta. By OpensourceCad.nl. Finds bodies and placed parts that repeat in a row, grid or circle, or as mirror images, and replaces them with real Pattern and Mirror features.",
   "capabilities": ["commands@0.2", "ui@0.1", "user-storage@0.1"],

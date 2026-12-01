@@ -1,0 +1,65 @@
+{
+  "entry": "find",
+  "design": "placed-parts.sc",
+  "expect": {
+    "reply": {
+      "result": {
+        "summary": "2 pattern(s) and 0 mirror(s) found",
+        "patterns": [
+          {
+            "number": 1,
+            "kind": "linear",
+            "part": "Bracket",
+            "seed": "Bracket:1",
+            "count": 4,
+            "spacing": 30,
+            "direction": [
+              1,
+              0,
+              0
+            ],
+            "copies": [
+              "Bracket:2",
+              "Bracket:3",
+              "Bracket:4"
+            ]
+          },
+          {
+            "number": 2,
+            "kind": "circular",
+            "part": "Clip",
+            "seed": "Clip:1",
+            "count": 6,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "axis_origin": [
+              0,
+              50,
+              0
+            ],
+            "copies": [
+              "Clip:2",
+              "Clip:3",
+              "Clip:4",
+              "Clip:5",
+              "Clip:6"
+            ]
+          }
+        ],
+        "not_recognized": [
+          {
+            "bodies": [
+              "Clip:7"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "params": {
+    "min_count": 3
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "entry": "replace",
+  "design": "unturned-ring.sc",
+  "expect": {
+    "reply": {"result": {"summary": "0 of 1 replaced; 1 not exact",
+      "patterns": [{"number": 1, "kind": "circular", "count": 6, "replaced": false}]}},
+    "model": {"body_count": 6, "total": {"volume_mm3": 1248}}
+  }
+}

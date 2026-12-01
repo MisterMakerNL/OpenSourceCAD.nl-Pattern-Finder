@@ -1,0 +1,30 @@
+{
+  "entry": "find",
+  "design": "turned-bolts.sc",
+  "expect": {
+    "reply": {
+      "result": {
+        "summary": "0 pattern(s) and 0 mirror(s) found",
+        "not_recognized": [
+          {
+            "bodies": [
+              "Bolt",
+              "Ring4",
+              "Row2",
+              "Row3",
+              "Row4",
+              "Ring1",
+              "Ring2",
+              "Ring3",
+              "Ring5",
+              "Ring6"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "params": {
+    "min_count": 3
+  }
+}

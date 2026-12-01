@@ -1,0 +1,12 @@
+{
+  "entry": "replace",
+  "design": "name-taken.sc",
+  "expect": {
+    "reply": {"result": {"summary": "2 of 2 replaced; 0 not exact",
+      "patterns": [
+        {"number": 1, "kind": "linear", "seed": "Row1", "spacing": 20, "feature": "Row1 pattern 2"},
+        {"number": 2, "kind": "mirror", "sources": ["MirA"], "feature": "MirA mirror"}
+      ]}},
+    "model": {"body_count": 7}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "entry": "replace",
+  "design": "loose-patterns.sc",
+  "params": {"row": "17"},
+  "expect": {"reply": {"result": {"summary": "3 of 3 replaced; 0 not exact"}}}
+}

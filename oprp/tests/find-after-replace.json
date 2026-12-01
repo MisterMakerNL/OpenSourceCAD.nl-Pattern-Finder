@@ -1,0 +1,5 @@
+{
+  "entry": "find",
+  "design": "replaced-patterns.sc",
+  "expect": {"reply": {"result": {"summary": "0 pattern(s) and 0 mirror(s) found", "patterns": [], "not_recognized": []}}}
+}

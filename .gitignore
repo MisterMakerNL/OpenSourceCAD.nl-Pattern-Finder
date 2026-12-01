@@ -1,0 +1,5 @@
+target/
+out/
+*.zip
+.~*.lock
+/*.sc

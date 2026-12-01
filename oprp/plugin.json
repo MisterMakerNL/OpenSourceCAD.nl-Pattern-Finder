@@ -1,0 +1,66 @@
+{
+  "id": "oprp",
+  "name": "OpensourceCad.nl Pattern recognition Plugin (OPRP)",
+  "version": "0.6.6",
+  "updates": {"github": "MisterMakerNL/OpenSourceCAD.nl-Pattern-Finder"},
+  "description": "Beta. By OpensourceCad.nl. Finds bodies and placed parts that repeat in a row, grid or circle, or as mirror images, and replaces them with real Pattern and Mirror features.",
+  "capabilities": ["commands@0.2", "ui@0.1", "user-storage@0.1"],
+  "runtime": {
+    "module": "oprp.wasm",
+    "commands": ["body.remove_history", "component.activate", "component.list", "document.inspect", "inspect.interference", "inspect.measure", "model.faces", "select.set", "selection.delete", "solid.mirror", "solid.move", "solid.pattern.circular", "solid.pattern.rectangular", "timeline.inspect"],
+    "entries": [
+      {
+        "name": "find",
+        "effect": "edit",
+        "input_schema": {"type": "object", "properties": {
+          "min_count": {"type": "integer", "title": "Fewest in a pattern", "description": "Counting the first one; mirrors are always pairs. 2 also finds pairs", "default": 3, "minimum": 2},
+          "tolerance": {"type": "number", "title": "Tolerance", "default": 0.01, "minimum": 0.000001, "unit": "mm"},
+          "mirrors": {"type": "boolean", "title": "Find mirrors", "description": "Mirror images across planes square to X, Y or Z", "default": true},
+          "bolts": {"type": "boolean", "title": "Recognize bolts", "description": "Also find bolts, pins and the like placed by hand, their heads turned a little differently; Replace lines them up like the first one", "default": false}
+        }},
+        "slots": [{"kind": "ribbon", "name": "Model"}]
+      },
+      {
+        "name": "replace",
+        "effect": "edit",
+        "input_schema": {"type": "object", "additionalProperties": true, "properties": {
+          "row": {"type": "string", "title": "Rows", "description": "Pattern numbers to replace, such as 1,3; empty: every pattern (with the options of the last Find)", "default": ""},
+          "skip": {"type": "string", "title": "Skip", "description": "With no rows: pattern numbers to leave as they are, such as 2, 5", "default": ""}
+        }}
+      },
+      {
+        "name": "select",
+        "effect": "edit",
+        "input_schema": {"type": "object", "additionalProperties": true, "properties": {
+          "row": {"type": "string", "title": "Rows", "description": "Rows of the Patterns panel to select, such as 1,3,u1", "default": ""}
+        }}
+      }
+    ],
+    "ui": {
+      "ui_version": 1,
+      "panels": [{
+        "id": "patterns", "title": "Patterns", "zones": ["right", "bottom"],
+        "layout": {"root": 0, "nodes": [
+          {"widget": {"group": [1, 2]}},
+          {"widget": {"toolbar": [
+            {"label": "Find", "icon": null, "entry": "find"},
+            {"label": "Replace", "icon": null, "entry": "replace"}
+          ]}},
+          {"widget": {"table": {
+            "bind": "/patterns", "row_id": "id",
+            "columns": [
+              {"key": "number", "label": "#", "unit": null},
+              {"key": "kind", "label": "Kind", "unit": null},
+              {"key": "bodies", "label": "What", "unit": null},
+              {"key": "layout", "label": "Layout", "unit": null},
+              {"key": "status", "label": "Status", "unit": null}
+            ],
+            "select": "multi", "on_select": "select", "on_edit": null
+          }}}
+        ]}
+      }],
+      "workspaces": []
+    },
+    "limits": {"fuel": 10000000000, "memory_mib": 64, "deadline_ms": 5000}
+  }
+}

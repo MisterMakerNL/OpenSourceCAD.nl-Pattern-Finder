@@ -1,0 +1,64 @@
+{
+  "entry": "find",
+  "design": "turned-bolts.sc",
+  "params": {
+    "bolts": true
+  },
+  "expect": {
+    "reply": {
+      "result": {
+        "summary": "2 pattern(s) and 0 mirror(s) found",
+        "not_recognized": [],
+        "patterns": [
+          {
+            "number": 1,
+            "kind": "linear",
+            "seed": "Bolt",
+            "count": 4,
+            "spacing": 30,
+            "copies": [
+              "Row2",
+              "Row3",
+              "Row4"
+            ],
+            "straightened": {
+              "turns_deg": [
+                -7,
+                4,
+                -12
+              ]
+            }
+          },
+          {
+            "number": 2,
+            "kind": "circular",
+            "seed": "Ring1",
+            "count": 6,
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "copies": [
+              "Ring2",
+              "Ring3",
+              "Ring4",
+              "Ring5",
+              "Ring6"
+            ],
+            "straightened": {
+              "turns_deg": [
+                8,
+                -5,
+                3,
+                5,
+                -3
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "tolerance": 0.000001
+  }
+}

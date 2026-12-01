@@ -1,0 +1,14 @@
+{
+  "entry": "find",
+  "design": "loose-mirrors.sc",
+  "expect": {
+    "reply": {"result": {"summary": "1 pattern(s) and 2 mirror(s) found",
+      "patterns": [
+        {"number": 1, "kind": "linear", "seed": "loose-mirrors (3)", "count": 3, "spacing": 10},
+        {"number": 2, "kind": "mirror", "sources": ["loose-mirrors (3)", "loose-mirrors (4)", "loose-mirrors (5)"], "copies": ["loose-mirrors (6)", "loose-mirrors (7)", "loose-mirrors (8)"], "plane_origin": [40, 0, 0], "plane_normal": [1, 0, 0]},
+        {"number": 3, "kind": "mirror", "sources": ["loose-mirrors"], "copies": ["loose-mirrors (2)"], "plane_origin": [150, 0, 0], "plane_normal": [1, 0, 0]}
+      ],
+      "not_recognized": []}},
+    "model": {"body_count": 9, "total": {"volume_mm3": 1164}}
+  }
+}

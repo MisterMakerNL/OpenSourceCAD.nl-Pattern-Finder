@@ -1,0 +1,9 @@
+{
+  "entry": "replace",
+  "design": "loose-patterns.sc",
+  "params": {"skip": "2"},
+  "expect": {
+    "reply": {"result": {"summary": "2 of 3 replaced; 0 not exact"}},
+    "model": {"body_count": 16, "total": {"volume_mm3": 2190.4777960769375}}
+  }
+}

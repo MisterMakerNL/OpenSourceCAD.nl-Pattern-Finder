@@ -1,0 +1,8 @@
+{
+  "entry": "replace",
+  "design": "loose-mirrors.sc",
+  "expect": {
+    "reply": {"result": {"summary": "3 of 3 replaced; 0 not exact"}},
+    "model": {"body_count": 9, "total": {"volume_mm3": 1164}}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "entry": "select",
+  "design": "placed-parts.sc",
+  "params": {"row": "2"},
+  "expect": {"reply": {"result": {"selected": 6}}}
+}

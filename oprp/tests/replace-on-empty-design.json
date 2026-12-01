@@ -1,0 +1,4 @@
+{
+  "entry": "replace",
+  "expect": {"error": "unsupported", "message": "no pattern or mirror to replace"}
+}

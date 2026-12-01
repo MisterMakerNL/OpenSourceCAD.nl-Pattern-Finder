@@ -1,0 +1,9 @@
+{
+  "entry": "replace",
+  "design": "chained-bolts.sc",
+  "params": {"bolts": true},
+  "expect": {
+    "reply": {"result": {"summary": "1 of 1 replaced; 0 not exact"}},
+    "model": {"body_count": 6, "total": {"volume_mm3": 11930.570581428452}}
+  }
+}

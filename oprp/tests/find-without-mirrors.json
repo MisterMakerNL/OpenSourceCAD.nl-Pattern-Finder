@@ -1,0 +1,9 @@
+{
+  "entry": "find",
+  "design": "loose-mirrors.sc",
+  "params": {"mirrors": false},
+  "expect": {
+    "reply": {"result": {"summary": "2 pattern(s) and 0 mirror(s) found",
+      "not_recognized": [{"bodies": ["loose-mirrors", "loose-mirrors (2)"]}]}}
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "entry": "select",
+  "design": "loose-mirrors.sc",
+  "params": {"row": "1,3"},
+  "expect": {"reply": {"result": {"selected": 5}}}
+}

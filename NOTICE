@@ -1,0 +1,18 @@
+OpensourceCad.nl Pattern recognition Plugin (OPRP)
+Copyright (c) 2026 MisterMakerNL (OpensourceCad.nl), licensed under CC BY-NC 4.0 (see LICENSE).
+
+This repository and the built plugin (oprp.wasm, oprp.zip) also contain third-party
+material, which stays under its own licence:
+
+- oprp-src/wit/plugin.wit: SolidCraft's plugin interface (WIT), copied unchanged from
+  SolidCraft (https://github.com/tangency-labs/solidcraft).
+  Copyright (c) 2026 SolidCraft contributors. Licensed under MIT OR Apache-2.0.
+
+- The Rust libraries compiled into oprp.wasm, among them serde_json, serde, itoa,
+  ryu, memchr and the wit-bindgen runtime, and the code wit-bindgen generates.
+  Each is licensed by its authors under MIT, Apache-2.0 or a similar permissive
+  licence (Apache-2.0 WITH LLVM-exception, Zlib, Unlicense, Unicode-3.0), as listed
+  in each crate's Cargo.toml; `cargo metadata` in oprp-src lists them all.
+
+The non-commercial terms of CC BY-NC 4.0 apply only to the work of MisterMakerNL
+(OpensourceCad.nl), not to these third-party parts.

@@ -1,0 +1,15 @@
+{
+  "entry": "find",
+  "design": "placed-parts-replaced.sc",
+  "expect": {
+    "reply": {
+      "result": {
+        "summary": "0 pattern(s) and 0 mirror(s) found",
+        "patterns": []
+      }
+    }
+  },
+  "params": {
+    "min_count": 3
+  }
+}

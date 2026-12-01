@@ -1,0 +1,6 @@
+{
+  "entry": "find",
+  "design": "placed-parts.sc",
+  "params": {"parts": false},
+  "expect": {"reply": {"result": {"summary": "0 pattern(s) and 0 mirror(s) found", "left_out": {"bodies": 11}}}}
+}

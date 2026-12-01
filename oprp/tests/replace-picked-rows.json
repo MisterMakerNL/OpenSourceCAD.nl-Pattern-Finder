@@ -1,0 +1,10 @@
+{
+  "entry": "replace",
+  "design": "loose-patterns.sc",
+  "params": {"row": "3"},
+  "expect": {
+    "reply": {"result": {"summary": "1 of 3 replaced; 0 not exact",
+      "patterns": [{"number": 1, "replaced": false}, {"number": 2, "replaced": false}, {"number": 3, "replaced": true}]}},
+    "model": {"body_count": 16, "total": {"volume_mm3": 2190.4777960769375}}
+  }
+}

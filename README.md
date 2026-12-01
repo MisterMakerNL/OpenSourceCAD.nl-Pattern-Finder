@@ -1,5 +1,5 @@
 # OPRP: OpensourceCad.nl Pattern recognition Plugin (beta)
-<img width="1254" height="1254" alt="afbeelding" src="https://github.com/user-attachments/assets/759645b0-59a1-4b84-bbab-2bfd3e701823" />
+<img width="1254" height="1254" alt="afbeelding" src="https://github.com/user-attachments/assets/7f53f060-2429-428b-912b-e1557eeabf5c" />
 
 > **Beta.** This plugin works on the designs it was tested with, but it is still young: save your design before **Replace**, check the result, and use Undo if something looks wrong. Bug reports are welcome in the issues.
 

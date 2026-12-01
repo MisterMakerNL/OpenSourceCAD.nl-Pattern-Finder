@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "id": "oprp",
+  "name": "OpensourceCad.nl Pattern recognition Plugin (OPRP)",
+  "kind": "plugin",
+  "version": "0.6.6",
+  "licence": "CC-BY-NC-4.0",
+  "min_app_version": "0.53.0",
+  "summary": "Beta. Finds bodies and placed parts that repeat in a row, grid or circle, or as mirror images, and replaces them with real Pattern and Mirror features.",
+  "description": "README.md",
+  "category": "productivity",
+  "tags": ["pattern", "mirror", "step", "import", "cleanup", "assembly"],
+  "permissions": [
+    "commands:body",
+    "commands:component",
+    "commands:document",
+    "commands:inspect",
+    "commands:model",
+    "commands:select",
+    "commands:selection",
+    "commands:solid",
+    "commands:timeline"
+  ],
+  "files": [
+    { "asset": "oprp.zip", "role": "package" }
+  ]
+}

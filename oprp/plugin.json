@@ -1,7 +1,7 @@
 {
   "id": "oprp",
   "name": "OpensourceCad.nl Pattern recognition Plugin (OPRP)",
-  "version": "0.6.7",
+  "version": "0.6.8",
   "updates": {"github": "MisterMakerNL/OpenSourceCAD.nl-Pattern-Finder"},
   "description": "Beta. By OpensourceCad.nl. Finds bodies and placed parts that repeat in a row, grid or circle, or as mirror images, and replaces them with real Pattern and Mirror features.",
   "capabilities": ["commands@0.2", "ui@0.1", "user-storage@0.1"],
@@ -12,7 +12,7 @@
       {
         "name": "find",
         "effect": "edit",
-        "input_schema": {"type": "object", "properties": {
+        "input_schema": {"type": "object", "x-solidcraft-icon": "icons/find.svg", "properties": {
           "min_count": {"type": "integer", "title": "Fewest in a pattern", "description": "Counting the first one; mirrors are always pairs. 2 also finds pairs", "default": 3, "minimum": 2},
           "tolerance": {"type": "number", "title": "Tolerance", "default": 0.01, "minimum": 0.000001, "unit": "mm"},
           "mirrors": {"type": "boolean", "title": "Find mirrors", "description": "Mirror images across planes square to X, Y or Z", "default": true},

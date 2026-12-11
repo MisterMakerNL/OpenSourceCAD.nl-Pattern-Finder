@@ -19,6 +19,7 @@ wasm-tools component new target/wasm32-unknown-unknown/release/oprp.wasm -o oprp
 "$CLI" plugin test oprp --require-cases
 
 rm -f oprp.zip
-powershell.exe -NoProfile -Command "Compress-Archive -Path oprp/plugin.json, oprp/oprp.wasm -DestinationPath oprp.zip"
+# Python, not Compress-Archive: Windows PowerShell 5 can write backslashes into the zip paths of subfolders.
+python -c "import zipfile; z = zipfile.ZipFile('oprp.zip', 'w', zipfile.ZIP_DEFLATED); [z.write('oprp/' + f, f) for f in ('plugin.json', 'oprp.wasm', 'icons/find.svg')]; z.close()"
 "$CLI" plugin check oprp.zip
 echo "Built oprp.zip"

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Find patterns</title>
+  <path d="M 10.50 19.80 L 16.74 23.40 L 10.50 27.00 L 4.26 23.40 Z" fill="#e2e8ef"/>
+  <path d="M 4.26 23.40 L 10.50 27.00 L 10.50 34.20 L 4.26 30.60 Z" fill="#b8c3cf"/>
+  <path d="M 10.50 27.00 L 16.74 23.40 L 16.74 30.60 L 10.50 34.20 Z" fill="#8e9faf"/>
+  <path d="M 10.50 19.80 L 16.74 23.40 L 16.74 30.60 L 10.50 34.20 L 4.26 30.60 L 4.26 23.40 Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 4.26 23.40 L 10.50 27.00 L 16.74 23.40 M 10.50 27.00 L 10.50 34.20" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 27.30 19.80 L 33.54 23.40 L 27.30 27.00 L 21.06 23.40 Z" fill="#e2e8ef"/>
+  <path d="M 21.06 23.40 L 27.30 27.00 L 27.30 34.20 L 21.06 30.60 Z" fill="#b8c3cf"/>
+  <path d="M 27.30 27.00 L 33.54 23.40 L 33.54 30.60 L 27.30 34.20 Z" fill="#8e9faf"/>
+  <path d="M 27.30 19.80 L 33.54 23.40 L 33.54 30.60 L 27.30 34.20 L 21.06 30.60 L 21.06 23.40 Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 21.06 23.40 L 27.30 27.00 L 33.54 23.40 M 27.30 27.00 L 27.30 34.20" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 44.10 19.80 L 50.34 23.40 L 44.10 27.00 L 37.86 23.40 Z" fill="#e2e8ef"/>
+  <path d="M 37.86 23.40 L 44.10 27.00 L 44.10 34.20 L 37.86 30.60 Z" fill="#b8c3cf"/>
+  <path d="M 44.10 27.00 L 50.34 23.40 L 50.34 30.60 L 44.10 34.20 Z" fill="#8e9faf"/>
+  <path d="M 44.10 19.80 L 50.34 23.40 L 50.34 30.60 L 44.10 34.20 L 37.86 30.60 L 37.86 23.40 Z" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 37.86 23.40 L 44.10 27.00 L 50.34 23.40 M 44.10 27.00 L 44.10 34.20" fill="none" stroke="#34465b" stroke-width="2.55" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 50.92 36.08 L 58.50 51.50" fill="none" stroke="#236ead" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="44.10" cy="27.50" r="11" fill="none" stroke="#236ead" stroke-width="4.25" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
